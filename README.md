@@ -9,7 +9,7 @@ Sitio web: https://ldaniel91.github.io/ldsmartlab-servicios/
 - **LD SmartLab Finanzas v1.9**: https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-finanzas/LD_SmartLab_Finanzas.apk
 - **SmartSMS Finance Pro v2.1**: https://github.com/LDaniel91/ld-smartlab-apps/releases/download/smartsms-finance-pro/SmartSMS_Finance_Pro.apk
 - **LD SmartLab Negocio Pro v1.6**: https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-negocio-pro/LD_SmartLab_Negocio_Pro.apk
-- **Lector EPUB v1.1**: https://github.com/LDaniel91/ld-smartlab-apps/releases/download/v1.0-lector-epub/Lector_EPUB.apk
+- **Lector EPUB v1.2**: https://github.com/LDaniel91/ld-smartlab-apps/releases/download/v1.0-lector-epub/Lector_EPUB.apk
 
 ## Derechos de autor
 
