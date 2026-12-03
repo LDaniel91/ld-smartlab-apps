@@ -1,8 +1,8 @@
 {
   "apps": {
-    "negocio_pro": {"versionCode": 6, "versionName": "1.5", "apkUrl": "https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-negocio-pro/LD_SmartLab_Negocio_Pro.apk", "notes": "Reportes con gráficos, animaciones y selectores de fecha y hora."},
-    "finanzas": {"versionCode": 9, "versionName": "1.8", "apkUrl": "https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-finanzas/LD_SmartLab_Finanzas.apk", "notes": "Bonificaciones en servicios, movimientos recientes y selectores de fecha y hora."},
-    "smartsms": {"versionCode": 11, "versionName": "2.0", "apkUrl": "https://github.com/LDaniel91/ld-smartlab-apps/releases/download/smartsms-finance-pro/SmartSMS_Finance_Pro.apk", "notes": "Versión estable actual."},
-    "lector_epub": {"versionCode": 1, "versionName": "1.0", "apkUrl": "https://github.com/LDaniel91/ld-smartlab-apps/releases/download/v1.0-lector-epub/Lector_EPUB.apk", "notes": "Versión estable actual."}
+    "negocio_pro": {"versionCode": 7, "versionName": "1.6", "apkUrl": "https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-negocio-pro/LD_SmartLab_Negocio_Pro.apk", "notes": "Aviso automático de nuevas versiones dentro de la app."},
+    "finanzas": {"versionCode": 10, "versionName": "1.9", "apkUrl": "https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-finanzas/LD_SmartLab_Finanzas.apk", "notes": "Aviso automático de nuevas versiones dentro de la app."},
+    "smartsms": {"versionCode": 12, "versionName": "2.1", "apkUrl": "https://github.com/LDaniel91/ld-smartlab-apps/releases/download/smartsms-finance-pro/SmartSMS_Finance_Pro.apk", "notes": "Aviso automático de nuevas versiones dentro de la app."},
+    "lector_epub": {"versionCode": 2, "versionName": "1.1", "apkUrl": "https://github.com/LDaniel91/ld-smartlab-apps/releases/download/v1.0-lector-epub/Lector_EPUB.apk", "notes": "Aviso automático de nuevas versiones dentro de la app."}
   }
 }
