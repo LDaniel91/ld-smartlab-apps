@@ -10,6 +10,7 @@ Sitio web: https://ldaniel91.github.io/ldsmartlab-servicios/
 - **SmartSMS Finance Pro v2.1**: https://github.com/LDaniel91/ld-smartlab-apps/releases/download/smartsms-finance-pro/SmartSMS_Finance_Pro.apk
 - **LD SmartLab Negocio Pro v1.6**: https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-negocio-pro/LD_SmartLab_Negocio_Pro.apk
 - **Lector EPUB v1.3**: lector EPUB/PDF con clasificación de contenido y escaneo automático del almacenamiento. https://github.com/LDaniel91/ld-smartlab-apps/releases/download/v1.0-lector-epub/Lector_EPUB.apk
+- **LD Servicios Móviles v1.1**: consultas USSD de Cubacel, recargas, transferencia y Adelanta saldo, planes, Nauta/WiFi e historial local. https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-servicios-moviles/LD_Servicios_Moviles.apk
 
 ## Derechos de autor
 
