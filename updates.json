@@ -1,8 +1,9 @@
 {
-    "apps": {
-      "negocio_pro": {"versionCode": 7, "versionName": "1.6", "apkUrl": "https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-negocio-pro/LD_SmartLab_Negocio_Pro.apk", "notes": "Aviso automático de actualización dentro de la app: cuando haya una versión nueva, la app lo avisa y ofrece descargarla."},
-      "finanzas": {"versionCode": 10, "versionName": "1.9", "apkUrl": "https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-finanzas/LD_SmartLab_Finanzas.apk", "notes": "Aviso automático de actualización dentro de la app: cuando haya una versión nueva, la app lo avisa y ofrece descargarla."},
-      "smartsms": {"versionCode": 12, "versionName": "2.1", "apkUrl": "https://github.com/LDaniel91/ld-smartlab-apps/releases/download/smartsms-finance-pro/SmartSMS_Finance_Pro.apk", "notes": "Aviso automático de actualización dentro de la app: cuando haya una versión nueva, la app lo avisa y ofrece descargarla."},
-      "lector_epub": {"versionCode": 4, "versionName": "1.3", "apkUrl": "https://github.com/LDaniel91/ld-smartlab-apps/releases/download/v1.0-lector-epub/Lector_EPUB.apk", "notes": "v1.3: lectura EPUB y PDF, páginas que se giran como un libro real, guardar posición, modo noche, marcador de página y biblioteca local."}
-    }
+  "apps": {
+    "negocio_pro": {"versionCode": 7, "versionName": "1.6", "apkUrl": "https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-negocio-pro/LD_SmartLab_Negocio_Pro.apk", "notes": "Aviso automático de actualización dentro de la app: cuando haya una versión nueva, la app lo avisa y ofrece descargarla."},
+    "finanzas": {"versionCode": 10, "versionName": "1.9", "apkUrl": "https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-finanzas/LD_SmartLab_Finanzas.apk", "notes": "Aviso automático de actualización dentro de la app: cuando haya una versión nueva, la app lo avisa y ofrece descargarla."},
+    "smartsms": {"versionCode": 12, "versionName": "2.1", "apkUrl": "https://github.com/LDaniel91/ld-smartlab-apps/releases/download/smartsms-finance-pro/SmartSMS_Finance_Pro.apk", "notes": "Aviso automático de actualización dentro de la app: cuando haya una versión nueva, la app lo avisa y ofrece descargarla."},
+    "lector_epub": {"versionCode": 4, "versionName": "1.3", "apkUrl": "https://github.com/LDaniel91/ld-smartlab-apps/releases/download/v1.0-lector-epub/Lector_EPUB.apk", "notes": "v1.3: lectura EPUB y PDF, páginas que se giran como un libro real, guardar posición, modo noche, marcador de página y biblioteca local."},
+    "market": {"versionCode": 2, "versionName": "2.1", "apkUrl": "https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-market/LD_SmartLab_Market.apk", "notes": "Estilo tipo Negocio Pro, menú dinámico, privacidad, términos, derecho de autor, historial y buscador de actualizaciones."}
   }
+}
