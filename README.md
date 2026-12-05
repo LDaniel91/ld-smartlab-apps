@@ -11,7 +11,7 @@ Sitio web: https://ldaniel91.github.io/ldsmartlab-servicios/
 - **LD SmartLab Negocio Pro v1.6**: https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-negocio-pro/LD_SmartLab_Negocio_Pro.apk
 - **Lector EPUB v1.3**: lector EPUB/PDF con clasificación de contenido y escaneo automático del almacenamiento. https://github.com/LDaniel91/ld-smartlab-apps/releases/download/v1.0-lector-epub/Lector_EPUB.apk
 - **LD SmartLab Market v2.1**: https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-market/LD_SmartLab_Market.apk
-- **LD Servicios Móviles v3.1**: https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-servicios-moviles/LD_Servicios_Moviles.apk
+- **LD Servicios Móviles v3.2**: https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-servicios-moviles/LD_Servicios_Moviles.apk
 
 ## Derechos de autor
 
