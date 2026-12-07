@@ -7,7 +7,7 @@ Sitio web: https://ldaniel91.github.io/ldsmartlab-servicios/
 ## Descargas oficiales
 
 - **LD SmartLab Finanzas v2.0**: https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-finanzas/LD_SmartLab_Finanzas.apk
-- **SmartSMS Finance Pro v2.3**: corrección de seguridad para Play Protect. https://github.com/LDaniel91/ld-smartlab-apps/releases/download/smartsms-finance-pro/SmartSMS_Finance_Pro.apk
+- **SmartSMS Finance Pro v3.0**: corrección de seguridad para Play Protect. https://github.com/LDaniel91/ld-smartlab-apps/releases/download/smartsms-finance-pro/SmartSMS_Finance_Pro.apk
 - **LD SmartLab Negocio Pro v2.3 (versionCode 15)**: https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-negocio-pro/LD_SmartLab_Negocio_Pro.apk
 - **Lector EPUB v1.4**: lector EPUB/PDF con clasificación de contenido y escaneo automático del almacenamiento. https://github.com/LDaniel91/ld-smartlab-apps/releases/download/v1.0-lector-epub/Lector_EPUB.apk
 - **LD SmartLab Market v2.1**: https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-market/LD_SmartLab_Market.apk
