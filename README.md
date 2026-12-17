@@ -6,6 +6,7 @@ Sitio web: https://ldaniel91.github.io/ldsmartlab-servicios/
 
 ## Descargas oficiales
 
+- **LD SmartLab v1.2**: aplicación oficial de la empresa, funciona sin internet. https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab/LD_SmartLab.apk
 - **LD SmartLab Finanzas v2.2.1**: https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-finanzas/LD_SmartLab_Finanzas.apk
 - **SmartSMS Finance Pro v3.4**: corrección de seguridad para Play Protect. https://github.com/LDaniel91/ld-smartlab-apps/releases/download/smartsms-finance-pro/SmartSMS_Finance_Pro.apk
 - **ERP LD SmartLab Negocio Pro v3.0 (versionCode 22)**: https://github.com/LDaniel91/ld-smartlab-apps/releases/download/ld-smartlab-negocio-pro/LD_SmartLab_Negocio_Pro.apk
